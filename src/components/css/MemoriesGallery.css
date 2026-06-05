@@ -1,0 +1,57 @@
+﻿
+.memories-gallery-page {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease-in-out;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #343a40;
+    margin-top: 2rem;
+}
+
+/* Upload input styling */
+.custom-upload-input {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.memory-image {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+    .memory-image:hover {
+        transform: scale(1.05);
+    }
+
+/* Animated fade-in effect */
+.animate__animated.animate__fadeInUp {
+    animation-duration: 1s;
+    animation-delay: 0.1s;
+}
+
+/* Optional: Add spacing between elements */
+.mt-4 {
+    margin-top: 2rem;
+}
+
+.mb-4 {
+    margin-bottom: 2rem;
+}
+
+.mb-3 {
+    margin-bottom: 1.5rem;
+}

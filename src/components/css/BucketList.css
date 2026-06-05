@@ -1,0 +1,55 @@
+﻿
+.bucket-list-page {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease-in-out;
+}
+
+/* Title Styles */
+.bucket-list-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+/* Custom Input Styles */
+.custom-input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Custom Button Styles */
+.custom-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+    .custom-button:disabled {
+        background-color: #6c757d;
+    }
+
+/* List Item Styles */
+.custom-list-item {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+/* Smooth transition for page container */
+.bucket-list-page {
+    transition: all 0.5s ease-in-out;
+}
+
+/* Spacing for margin top */
+.mt-5 {
+    margin-top: 3rem;
+}

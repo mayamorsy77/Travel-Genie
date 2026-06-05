@@ -1,0 +1,88 @@
+﻿
+.budget-tracker-page {
+    padding-top: 20px;
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease-in-out;
+}
+
+/* Styling for Input Fields */
+.custom-input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Button Styling */
+.custom-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+ .custom-button:disabled {
+        background-color: #6c757d;
+  }
+
+    .custom-button .spinner-border {
+        color: white;
+    }
+
+/* Styling for Cards */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+/* Expense List Item Styling */
+.list-group-item {
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+}
+
+/* Header Styling */
+h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+h4 {
+    font-size: 1.5rem;
+    color: #343a40;
+}
+
+/* Total Expenses Styling */
+h5 {
+    font-size: 1.2rem;
+    color: #28a745;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Error Messages Styling */
+.invalid-feedback {
+    font-size: 0.875rem;
+    color: red;
+}
+
+/* Expense Input Section */
+.form-group input {
+    margin-bottom: 1rem;
+}
+
+/* Spacing and Layout */
+.mt-4 {
+    margin-top: 2rem;
+}
+
+.mb-4 {
+    margin-bottom: 2rem;
+}

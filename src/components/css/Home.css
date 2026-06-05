@@ -1,0 +1,25 @@
+﻿
+.home-page {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease-in-out;
+}
+
+.home-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.home-subtitle {
+    font-size: 1.5rem;
+    color: #343a40;
+}
+
+/* Add some padding and spacing */
+.mt-5 {
+    margin-top: 3rem;
+}
